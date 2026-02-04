@@ -1,0 +1,5 @@
+test+leakscanner_test_2026_02_04@gmail.com
+password=123
+api_key=ABCDEF
+.env
+token=XYZ
